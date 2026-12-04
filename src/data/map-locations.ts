@@ -132,6 +132,12 @@ export const mapLocations: MapLocationsData = {
       category: 'visited',
     },
     {
+      name: 'Florence, Italy',
+      lat: 43.7696,
+      lng: 11.2558,
+      category: 'visited',
+    },
+    {
       name: 'Falcade, Italy',
       lat: 46.3542,
       lng: 11.8697,
