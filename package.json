@@ -2,6 +2,7 @@
   "name": "gambhir.dev",
   "type": "module",
   "version": "1.2.0",
+  "packageManager": "pnpm@11.17.0",
   "description": "Gambhir Sharma Personal website",
   "author": "Gambhir <hey@gambhir.dev> (https://github.com/gambhirsharma/)",
   "license": "MIT",
@@ -12,7 +13,7 @@
     "personal"
   ],
   "engines": {
-    "node": ">=v18.17.1 || >=v20.3.0 || >=21"
+    "node": "22.x"
   },
   "scripts": {
     "prepare": "simple-git-hooks",
