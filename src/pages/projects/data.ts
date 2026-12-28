@@ -121,6 +121,12 @@ export const projectData: ProjectData = [
     title: 'AI/ML',
     projects: [
       {
+        text: 'rex-agent-monitor',
+        description: 'local dashboard for AI coding agents on linux',
+        icon: 'i-lucide-gauge',
+        href: 'https://github.com/gambhirsharma/rex-agent-monitor',
+      },
+      {
         text: 'Analyse NFT Network',
         description: 'analyse nft network',
         icon: 'i-ri-nft-line',

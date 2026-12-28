@@ -58,6 +58,7 @@ export default defineConfig({
     'i-ri-image-ai-line',
     'i-ri-nft-line',
     'i-ri-broadcast-line',
+    'i-lucide-gauge',
     'i-lucide-images',
     'i-lucide-server-cog',
     'i-lucide-radar',
