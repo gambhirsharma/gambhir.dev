@@ -86,6 +86,12 @@ export const projectData: ProjectData = [
         icon: 'i-ri-file-list-2-line',
         href: 'https://github.com/gambhirsharma/lazio-disco-bot/tree/main/lazio-serverless',
       },
+      {
+        text: 'gym-maxing',
+        description: '3D workout planner and tracker built on aws amplify',
+        icon: 'i-lucide-dumbbell',
+        href: 'https://github.com/gambhirsharma/gym-maxing',
+      },
       // {
       //  text: 'Project Name',
       //  description: 'Your project description information is a long piece of text.',
